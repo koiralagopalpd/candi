@@ -1,0 +1,6 @@
+{
+  "name": "यात्रा क्रश — Candy Journey Nepal",
+  "description": "कैंडी क्रश शैलीको नेपाली यात्रा म्याच-३ पजल गेम — ७७ जिल्लाबाट काठमाडौंसम्मको रमाइलो यात्रा।",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
